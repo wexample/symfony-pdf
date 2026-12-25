@@ -132,8 +132,8 @@ abstract class Page
         array $data,
         int|float $w,
         int|float $h,
-        int|float $x = null,
-        int|float $y = null,
+        int|float|null $x = null,
+        int|float|null $y = null,
         ?int $border = null,
         int $borderColorR = 0,
         int $borderColorV = 0,
@@ -205,8 +205,8 @@ abstract class Page
         array $variables,
         float $w,
         float $h,
-        float $x = null,
-        float $y = null,
+        ?float $x = null,
+        ?float $y = null,
         int $border = 0,
         int $ln = 0,
         bool $fill = false,
@@ -261,7 +261,7 @@ abstract class Page
         TCPDF $pdf,
         string $title,
         int $num = 1,
-        int|float $y = null,
+        int|float|null $y = null,
         array $args = []
     ) {
         $height = 7;
@@ -286,7 +286,7 @@ abstract class Page
         string $template,
         array $variables,
         int $height,
-        int|float $y = null
+        int|float|null $y = null
     ): int {
         $document = $this->getPdfService();
 
