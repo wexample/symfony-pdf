@@ -4,7 +4,7 @@ domains: []
 git:
   publication_strategy: main_push
 global:
-  name: symfony_pdf
+  name: symfony-pdf
   type: app
   version: 2.0.1
 wex:
