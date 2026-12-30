@@ -1,6 +1,6 @@
-# symfony_pdf
+# symfony-pdf
 
-Version: 2.0.1
+Version: 2.0.2
 
 Pdf helpers for Symfony
 
